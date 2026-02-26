@@ -2,7 +2,7 @@
 cask "rekal" do
   name "rekal"
   desc "Rekal — gives your agent precise memory"
-  homepage "https://github.com/rekal-dev/cli"
+  homepage "https://github.com/rekal-dev/rekal-cli"
   version "0.0.3"
 
   livecheck do
@@ -13,22 +13,22 @@ cask "rekal" do
 
   on_macos do
     on_intel do
-      url "https://github.com/rekal-dev/cli/releases/download/v#{version}/rekal_darwin_amd64.tar.gz"
+      url "https://github.com/rekal-dev/rekal-cli/releases/download/v#{version}/rekal_darwin_amd64.tar.gz"
       sha256 "2ccee751349f836b7158f0ce939ce1ff0866f3e86acb107161770cc825f5d92e"
     end
     on_arm do
-      url "https://github.com/rekal-dev/cli/releases/download/v#{version}/rekal_darwin_arm64.tar.gz"
+      url "https://github.com/rekal-dev/rekal-cli/releases/download/v#{version}/rekal_darwin_arm64.tar.gz"
       sha256 "5e1f751673a74da460f1fc60a3bd676e0137c6b3bfdf539b9ccbc4f4a4a9e8f5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rekal-dev/cli/releases/download/v#{version}/rekal_linux_amd64.tar.gz"
+      url "https://github.com/rekal-dev/rekal-cli/releases/download/v#{version}/rekal_linux_amd64.tar.gz"
       sha256 "3433b5bb6a9bd4f75a663a16cc748517b61a3871e104cb35c9a8f3dca4a9a1a2"
     end
     on_arm do
-      url "https://github.com/rekal-dev/cli/releases/download/v#{version}/rekal_linux_arm64.tar.gz"
+      url "https://github.com/rekal-dev/rekal-cli/releases/download/v#{version}/rekal_linux_arm64.tar.gz"
       sha256 "034e418cfbc9899072eda32e7ddc564d16b1fc5d315709b7bb4264adea799d3c"
     end
   end
